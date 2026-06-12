@@ -168,10 +168,3 @@ python ProtGO_linear.py
 
 **Mahpara Siddique**
 Self-directed research project | Bioinformatics & Deep Learning
-
-[![GitHub](https://img.shields.io/badge/GitHub-mahpara--siddique-black)](https://github.com/mahpara-siddique)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com/in/mahpara-siddique)
-
----
-
-*This project was completed independently as a portfolio project demonstrating applied deep learning in computational biology.*
