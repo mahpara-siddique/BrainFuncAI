@@ -1,3 +1,4 @@
+📄 Based on: ProtGO — "Function Prediction of Proteins using a Combined Multi-Modal and Multi-Task Deep Learning Model" (Su et al., CAFA5 Challenge 2023) This project adapts and extends ProtGO to a brain tumor-specific protein dataset.
 # 🧠 BrainFuncAI
 ### Gene Ontology Function Prediction for Brain Tumor Proteins using Deep Learning
 
